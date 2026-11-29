@@ -14,14 +14,9 @@
 </head>
 <body>
   <header class="site-header">
-    <nav class="site-nav" aria-label="主要導覽">
+    <div class="site-nav">
       <a class="wordmark" href="#top" aria-label="Tom & Wenny，回到封面">Tom <i>&</i> Wenny</a>
-      <div class="nav-links">
-        <a href="#about">關於我們</a>
-        <a href="#details">婚禮詳情</a>
-        <a class="nav-rsvp" href="#rsvp">出席回函</a>
-      </div>
-    </nav>
+    </div>
   </header>
 
   <main id="top">
@@ -33,7 +28,6 @@
         <div class="hero-copy">
           <p class="eyebrow hero-eyebrow">The Wedding Invitation</p>
           <h1 id="couple-names"><span>鄭丞宏 & 陳昱臻</span></h1>
-          <p class="hero-tagline">昱見你，彷彿找到人生的彩宏</p>
           <div class="hero-date">
             <time datetime="2027-03-13T12:00:00+08:00">2027.03.13</time>
           </div>
@@ -68,17 +62,21 @@
       </div>
 
       <section class="details-card" aria-labelledby="banquet-title">
-        <header class="details-date">
-          <time datetime="2027-03-13">2027.03.13</time>
-          <p>星期六</p>
-        </header>
-        <div class="banquet-info">
-          <h3 id="banquet-title">午宴資訊 <span lang="en">The Wedding Banquet</span></h3>
-          <p>
-            <strong class="no-wrap">台北萬豪酒店</strong><br>
-            <span class="no-wrap"><time datetime="2027-03-13T11:30:00+08:00">11:30 AM</time> 進場</span>
-          </p>
-        </div>
+        <h3 id="banquet-title" class="banquet-title">午宴資訊 <span lang="en">The Wedding Banquet</span></h3>
+        <dl class="banquet-info">
+          <div>
+            <dt>日期</dt>
+            <dd class="no-wrap"><time datetime="2027-03-13">2027.03.13</time>（六）</dd>
+          </div>
+          <div>
+            <dt>時間</dt>
+            <dd class="no-wrap"><time datetime="2027-03-13T11:30:00+08:00">11:30 AM</time> 進場</dd>
+          </div>
+          <div>
+            <dt>地點</dt>
+            <dd class="no-wrap">台北萬豪酒店</dd>
+          </div>
+        </dl>
 
         <details class="travel">
           <summary><span>交通指引 <small>Transportation</small></span></summary>
@@ -124,7 +122,29 @@
 
       <section class="details-card dress-code" aria-labelledby="dress-code-title">
         <h3 id="dress-code-title" lang="en">Dress Code</h3>
-        <p>待定</p>
+        <ul class="dress-code-list">
+          <li>
+            <span class="dress-code-swatch" style="--swatch: #FDF6C7" aria-hidden="true"></span>
+            <span class="dress-code-name">奶油黃</span>
+            <span>#FDF6C7</span>
+          </li>
+          <li>
+            <span class="dress-code-swatch" style="--swatch: #E3D5C5" aria-hidden="true"></span>
+            <span class="dress-code-name">燕麥米</span>
+            <span>#E3D5C5</span>
+          </li>
+          <li>
+            <span class="dress-code-swatch" style="--swatch: #D2B48C" aria-hidden="true"></span>
+            <span class="dress-code-name">淺駝色</span>
+            <span>#D2B48C</span>
+          </li>
+          <li>
+            <span class="dress-code-swatch" style="--swatch: #9E7E62" aria-hidden="true"></span>
+            <span class="dress-code-name">摩卡棕</span>
+            <span>#9E7E62</span>
+          </li>
+        </ul>
+        <p class="dress-code-note">邀請您穿著以上色系與我們共襄盛舉</p>
       </section>
     </section>
 
