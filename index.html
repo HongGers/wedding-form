@@ -15,7 +15,7 @@
 <body>
   <header class="site-header">
     <nav class="site-nav" aria-label="主要導覽">
-      <a class="wordmark" href="#top" aria-label="丞宏與昱臻，回到封面">C <i>&amp;</i> Y</a>
+      <a class="wordmark" href="#top" aria-label="Tom & Wenny，回到封面">Tom <i>&</i> Wenny</a>
       <div class="nav-links">
         <a href="#about">關於我們</a>
         <a href="#details">婚禮詳情</a>
@@ -32,10 +32,10 @@
       <div class="hero-inner">
         <div class="hero-copy">
           <p class="eyebrow hero-eyebrow">The Wedding Invitation</p>
-          <h1 id="couple-names"><span>鄭丞宏</span><i aria-hidden="true">&amp;</i><span>陳昱臻</span></h1>
+          <h1 id="couple-names"><span>鄭丞宏 & 陳昱臻</span></h1>
           <p class="hero-tagline">昱見你，彷彿找到人生的彩宏</p>
           <div class="hero-date">
-            <time datetime="2027-03-13T12:00:00+08:00">2027.03.13 <span>12:00 PM</span></time>
+            <time datetime="2027-03-13T12:00:00+08:00">2027.03.13</time>
           </div>
         </div>
       </div>
@@ -67,27 +67,65 @@
         <h2 id="details-title">婚禮詳情</h2>
       </div>
 
-      <div class="details-card">
+      <section class="details-card" aria-labelledby="banquet-title">
         <header class="details-date">
-          <time datetime="2027-03-13T12:00:00+08:00">2027.03.13</time>
-          <p>星期六 <span aria-hidden="true">／</span> <span class="no-wrap">中午 12:00</span></p>
+          <time datetime="2027-03-13">2027.03.13</time>
+          <p>星期六</p>
         </header>
-        <dl class="details-list">
-          <div><dt>婚禮儀式 <span>Ceremony</span></dt><dd>待定</dd></div>
-          <div><dt>午宴資訊 <span>Reception</span></dt><dd>待定</dd></div>
-          <div><dt>服裝建議 <span>Dress Code</span></dt><dd>待定</dd></div>
-        </dl>
+        <div class="banquet-info">
+          <h3 id="banquet-title">午宴資訊 <span lang="en">The Wedding Banquet</span></h3>
+          <p>
+            <strong class="no-wrap">台北萬豪酒店</strong><br>
+            <span class="no-wrap"><time datetime="2027-03-13T11:30:00+08:00">11:30 AM</time> 進場</span>
+          </p>
+        </div>
 
         <details class="travel">
-          <summary><span>交通指引 <small>Directions</small></span></summary>
+          <summary><span>交通指引 <small>Transportation</small></span></summary>
+          <figure class="travel-figure">
+            <img src="transportation-map.png" width="2061" height="1346" loading="lazy" alt="台北萬豪酒店周邊地圖，標示從劍南路站步行至飯店的路線、三處公車站，以及飯店與停車場入口">
+          </figure>
           <dl class="travel-list">
-            <div><dt>婚禮地點</dt><dd><span class="no-wrap">待定</span></dd></div>
-            <div><dt>地址</dt><dd><span class="no-wrap">待定</span></dd></div>
-            <div><dt><span class="no-wrap">捷運站</span></dt><dd><span class="no-wrap">待定</span></dd></div>
-            <div><dt>停車資訊</dt><dd><span class="no-wrap">待定</span></dd></div>
+            <div>
+              <dt>地址</dt>
+              <dd><span class="no-wrap">台北市中山區樂群二路 199 號</span></dd>
+            </div>
+            <div>
+              <dt>開車</dt>
+              <dd>
+                <p><strong>北上・中山高</strong><br>
+                  從<span class="no-wrap">圓山交流道</span>（出口 23A）接<span class="no-wrap">濱江街</span>往大直，左轉<span class="no-wrap">大直橋</span>，右轉沿<span class="no-wrap">明水路</span>，再右轉<span class="no-wrap">樂群二路</span>，左轉<span class="no-wrap">敬業四路</span>抵達。</p>
+                <p><strong>北上・北二高</strong><br>
+                  從<span class="no-wrap">南港交流道</span>（出口 15）接<span class="no-wrap">環東大道</span>往內湖，沿<span class="no-wrap">堤頂大道</span>左轉<span class="no-wrap">樂群二路</span>，再右轉<span class="no-wrap">敬業四路</span>抵達。</p>
+                <p><strong>南下・中山高汐止五股高架段</strong><br>
+                  從內湖堤頂方向（出口 18）接<span class="no-wrap">舊宗路二段</span>，再接<span class="no-wrap">堤頂大道二段</span>往大直，左轉<span class="no-wrap">樂群二路</span>，右轉<span class="no-wrap">敬業四路</span>抵達。</p>
+                <p>飯店入口與停車場入口皆在<span class="no-wrap">敬業四路</span>，停車場入口靠近<span class="no-wrap">樂群三路</span>。</p>
+              </dd>
+            </div>
+            <div>
+              <dt>捷運</dt>
+              <dd>搭乘文湖線至<span class="no-wrap">劍南路站 3 號出口</span>。出站後左轉<span class="no-wrap">植福路</span>，到<span class="no-wrap">敬業四路</span>交叉口右轉，沿<span class="no-wrap">敬業四路</span>直行 250 公尺抵達。</dd>
+            </div>
+            <div>
+              <dt>公車</dt>
+              <dd>
+                <p><strong>A｜<span class="no-wrap">敬業四路</span></strong>（<span class="no-wrap">敬業四路與樂群三路口</span>）<br>
+                  208、33、42、42區、553、72、藍20區、藍7</p>
+                <p><strong>B｜<span class="no-wrap">大直美堤花園二</span></strong>（<span class="no-wrap">敬業四路與樂群二路口</span>）<br>
+                  268、42、42區、553、645、645副、棕20、紅3、紅3區、綠16、藍20區、藍26、藍7</p>
+                <p><strong>C｜<span class="no-wrap">大直美堤花園一</span></strong>（<span class="no-wrap">樂群二路上</span>）<br>
+                  268、645、645副、677、棕20、紅3、紅3區、綠16、藍26</p>
+              </dd>
+            </div>
           </dl>
+          <a class="travel-map" href="https://www.google.com/maps/search/?api=1&query=Taipei%20Marriott%20Hotel%2C%20199%20Lequn%202nd%20Road%2C%20Taipei" target="_blank" rel="noopener">在 Google 地圖查看</a>
         </details>
-      </div>
+      </section>
+
+      <section class="details-card dress-code" aria-labelledby="dress-code-title">
+        <h3 id="dress-code-title" lang="en">Dress Code</h3>
+        <p>待定</p>
+      </section>
     </section>
 
     <section id="rsvp" class="rsvp section-pad" aria-labelledby="rsvp-title">
@@ -151,8 +189,8 @@
   </main>
 
   <footer class="site-footer">
-    <a class="wordmark" href="#top" aria-label="丞宏與昱臻，回到封面">C <i>&amp;</i> Y</a>
-    <p>鄭丞宏 <span aria-hidden="true">&amp;</span> 陳昱臻</p>
+    <a class="wordmark" href="#top" aria-label="Tom & Wenny，回到封面">Tom <i>&</i> Wenny</a>
+    <p>鄭丞宏 <span aria-hidden="true">&</span> 陳昱臻</p>
   </footer>
 </body>
 </html>
