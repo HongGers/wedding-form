@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f9f5ef">
+  <meta name="theme-color" content="#faf7f2">
   <meta name="description" content="鄭丞宏與陳昱臻的婚禮邀請函。2027 年 3 月 13 日，邀請你一起見證我們的這一天。">
   <title>鄭丞宏 & 陳昱臻｜婚禮邀請函</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -156,11 +156,11 @@
 
       <form id="rsvp-form" class="rsvp-form" method="post" target="rsvp-frame">
         <div class="field">
-          <label for="guest-name">姓名 <span lang="en">NAME</span></label>
+          <label for="guest-name">姓名 <span lang="en">NAME</span><span class="required-mark" aria-hidden="true">*</span></label>
           <input id="guest-name" name="entry.1262556027" type="text" autocomplete="name" required>
         </div>
         <div class="field">
-          <label for="guest-relationship">與新人關係 <span lang="en">RELATIONSHIP</span></label>
+          <label for="guest-relationship">與新人關係 <span lang="en">RELATIONSHIP</span><span class="required-mark" aria-hidden="true">*</span></label>
           <select id="guest-relationship" name="entry.1495490774" required>
             <option value="" selected disabled></option>
             <option>男方親戚</option>
@@ -172,14 +172,14 @@
           </select>
         </div>
         <div class="field">
-          <label for="guest-count">參加午宴人數 <span lang="en">LUNCH GUEST COUNT</span></label>
+          <label for="guest-count">參加午宴人數 <span lang="en">LUNCH GUEST COUNT</span><span class="required-mark" aria-hidden="true">*</span></label>
           <input id="guest-count" name="entry.513553074" type="number" inputmode="numeric" min="0" step="1" required aria-describedby="count-hint count-not-attending" aria-controls="guest-needs">
           <p id="count-hint" class="field-hint">請包含本人，使用兒童椅的賓客另計。</p>
           <p id="count-not-attending" class="field-hint" role="status" hidden>目前回函僅接受出席登記。如無法出席，請直接聯繫新人。</p>
         </div>
         <fieldset id="guest-needs" hidden disabled>
           <div class="field">
-            <label for="guest-diet">飲食需求 <span lang="en">DIETARY NEEDS</span></label>
+            <label for="guest-diet">飲食需求 <span lang="en">DIETARY NEEDS</span><span class="required-mark" aria-hidden="true">*</span></label>
             <select id="guest-diet" name="entry.1866120219" required>
               <option value="" selected disabled></option>
               <option>葷食</option>
@@ -205,6 +205,13 @@
         <noscript><p class="form-status">請啟用 JavaScript 以使用出席回函。</p></noscript>
       </form>
       <iframe id="rsvp-frame" name="rsvp-frame" title="Google 表單回函" hidden></iframe>
+      <dialog id="rsvp-confirmation" class="rsvp-confirmation" aria-labelledby="rsvp-confirmation-title" aria-describedby="rsvp-confirmation-message">
+        <h3 id="rsvp-confirmation-title">回函已送出</h3>
+        <p id="rsvp-confirmation-message">謝謝您的回覆。Google 表單的收件狀態無法在此頁確認。</p>
+        <form method="dialog">
+          <button type="submit" autofocus>關閉</button>
+        </form>
+      </dialog>
     </section>
   </main>
 

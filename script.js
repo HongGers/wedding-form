@@ -37,6 +37,7 @@ const notAttending = document.getElementById("count-not-attending");
 const frame = document.getElementById("rsvp-frame");
 const submitButton = form.querySelector("button[type='submit']");
 const status = document.getElementById("rsvp-status");
+const confirmation = document.getElementById("rsvp-confirmation");
 let submissionTimer;
 
 function updateGuestNeeds() {
@@ -49,7 +50,7 @@ function updateGuestNeeds() {
 }
 
 function showStatus(message) {
-  status.hidden = false;
+  status.hidden = !message;
   status.textContent = message;
 }
 
@@ -57,11 +58,12 @@ guestCount.addEventListener("input", updateGuestNeeds);
 guestCount.addEventListener("change", updateGuestNeeds);
 window.addEventListener("pageshow", updateGuestNeeds);
 guestName.addEventListener("input", () => guestName.setCustomValidity(""));
+confirmation.addEventListener("close", () => submitButton.focus());
 updateGuestNeeds();
 form.action = `https://docs.google.com/forms/d/e/${googleFormId}/formResponse`;
 submitButton.disabled = false;
 
-function finishSubmission(message) {
+function finishSubmission(message = "") {
   window.clearTimeout(submissionTimer);
   submissionTimer = undefined;
   submitButton.disabled = false;
@@ -72,6 +74,12 @@ function finishSubmission(message) {
 form.addEventListener("submit", (event) => {
   if (submissionTimer !== undefined) {
     event.preventDefault();
+    return;
+  }
+
+  if (!navigator.onLine) {
+    event.preventDefault();
+    showStatus("目前沒有網路連線，請連線後再試。");
     return;
   }
 
@@ -94,6 +102,7 @@ form.addEventListener("submit", (event) => {
   submitButton.disabled = true;
   submissionTimer = window.setTimeout(() => {
     finishSubmission("Google 表單回應逾時，收件狀態未確認。");
+    frame.src = "about:blank";
   }, 15000);
 });
 
@@ -119,5 +128,13 @@ frame.addEventListener("load", () => {
     if (error.name !== "SecurityError") throw error;
   }
 
-  finishSubmission("回函已送往 Google 表單，收件狀態未確認。");
+  if (!navigator.onLine) {
+    finishSubmission("網路連線已中斷，收件狀態未確認。");
+    return;
+  }
+
+  finishSubmission();
+  form.reset();
+  updateGuestNeeds();
+  confirmation.showModal();
 });
