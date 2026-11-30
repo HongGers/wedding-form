@@ -22,7 +22,6 @@
 html { scroll-behavior: smooth; scroll-padding-top: var(--nav-height); }
 body, h1, h2, h3, p, dl, dd { margin: 0; }
 a { color: inherit; text-decoration: none; }
-button, input, select, textarea { font: inherit; }
 [hidden] { display: none !important; }
 .no-wrap { white-space: nowrap; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
@@ -201,7 +200,7 @@ button, input, select, textarea { font: inherit; }
 .travel-list dd { color: var(--muted); overflow-x: auto; }
 .travel-list dd p + p { margin-top: .7rem; }
 .travel-list dd strong { color: var(--ink); font-weight: 600; }
-.travel-map { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: .24em; }
+.travel-map, .rsvp-link { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: .24em; }
 .dress-code { margin-top: 1.25rem; padding: 1.25rem clamp(1rem, 5vw, 2.4rem); }
 .dress-code h3 { font: 600 1.65rem/1.15 var(--display); }
 .dress-code-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.55rem, 2vw, .85rem); margin: 1.1rem 0 0; padding: 0; list-style: none; }
@@ -224,49 +223,17 @@ button, input, select, textarea { font: inherit; }
 .dress-code-name { color: var(--ink); font: 600 .875rem/1.4 var(--serif); white-space: nowrap; }
 .dress-code-note { margin-top: 1rem; color: var(--muted); text-align: center; }
 
-.rsvp-form {
-  width: min(100%, 34rem);
-  margin: 2.2rem auto 0;
-  padding: clamp(1.15rem, 4vw, 2.5rem);
-  border: 1px solid var(--line);
+.rsvp { text-align: center; }
+.rsvp-link { margin-top: .75rem; }
+.rsvp-embed {
+  display: block;
+  max-width: 100%;
+  height: clamp(22rem, 75svh, 54rem);
+  margin: .5rem auto 0;
+  border: 0;
   border-radius: 1.15rem;
-  background: var(--surface);
-  box-shadow: 0 .9rem 2.5rem rgb(var(--hero-rgb) / 7%);
 }
 
-.field + .field, .rsvp-form fieldset, .rsvp-form fieldset + .field { margin-top: 1.2rem; }
-.rsvp-form fieldset { min-inline-size: 0; margin-inline: 0; margin-bottom: 0; padding: 0; border: 0; }
-.field label { display: block; margin-bottom: .38rem; font-weight: 600; }
-.field label span[lang="en"] { margin-inline-start: .35em; color: var(--accent); font: 700 .85rem/1.2 var(--display); letter-spacing: .09em; }
-.required-mark { margin-inline-start: .25em; color: #a32d3a; }
-.field input, .field select, .field textarea { display: block; width: 100%; min-height: 3rem; padding: .5rem .8rem; border: 1px solid var(--mocha); border-radius: .55rem; background: var(--surface); color: var(--ink); }
-.field textarea { resize: vertical; }
-.field select {
-  appearance: none;
-  padding-inline-end: 2.4rem;
-  background: linear-gradient(45deg, transparent 50%, var(--accent) 50%) right 1.25rem center / .35rem .35rem no-repeat, linear-gradient(135deg, var(--accent) 50%, transparent 50%) right .9rem center / .35rem .35rem no-repeat, var(--surface);
-}
-
-.field-hint, .form-status { margin-top: .55rem; color: var(--muted); font-size: .88rem; }
-.rsvp-form button, .rsvp-confirmation button {
-  width: 100%;
-  min-height: 3.2rem;
-  margin-top: 1.55rem;
-  border: 1px solid var(--accent);
-  border-radius: .55rem;
-  background: var(--accent);
-  color: var(--surface);
-  font-weight: 600;
-  letter-spacing: .14em;
-  cursor: pointer;
-}
-
-.rsvp-form button:hover, .rsvp-confirmation button:hover { background: var(--hero-shade); }
-.rsvp-form button:disabled { opacity: .72; cursor: default; }
-.form-status { margin-top: .85rem; }
-.rsvp-confirmation { width: min(100% - 2rem, 25rem); padding: 1.5rem; border: 1px solid var(--tan); border-radius: 1.15rem; background: var(--surface); color: var(--ink); text-align: center; }
-.rsvp-confirmation::backdrop { background: rgb(var(--hero-rgb) / 55%); }
-.rsvp-confirmation p { margin-top: .55rem; color: var(--muted); }
 .site-footer { display: grid; justify-items: center; gap: .5rem; padding: 2rem 1rem; border-top: 1px solid var(--mocha); }
 .site-footer p { font-size: .88rem; }
 

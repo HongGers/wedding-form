@@ -154,64 +154,15 @@
         <h2 id="rsvp-title">出席回函</h2>
       </div>
 
-      <form id="rsvp-form" class="rsvp-form" method="post" target="rsvp-frame">
-        <div class="field">
-          <label for="guest-name">姓名 <span lang="en">NAME</span><span class="required-mark" aria-hidden="true">*</span></label>
-          <input id="guest-name" name="entry.1262556027" type="text" autocomplete="name" required>
-        </div>
-        <div class="field">
-          <label for="guest-relationship">與新人關係 <span lang="en">RELATIONSHIP</span><span class="required-mark" aria-hidden="true">*</span></label>
-          <select id="guest-relationship" name="entry.1495490774" required>
-            <option value="" selected disabled></option>
-            <option value="男方親戚">男方家人親戚</option>
-            <option>男方朋友</option>
-            <option>男方同事</option>
-            <option value="女方親戚">女方家人親戚</option>
-            <option>女方朋友</option>
-            <option>女方同事</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="guest-count">參加午宴人數 <span lang="en">LUNCH GUEST COUNT</span><span class="required-mark" aria-hidden="true">*</span></label>
-          <input id="guest-count" name="entry.513553074" type="number" inputmode="numeric" min="0" step="1" required aria-describedby="count-hint count-not-attending" aria-controls="guest-needs">
-          <p id="count-hint" class="field-hint">請包含本人，使用兒童椅的賓客另計。</p>
-          <p id="count-not-attending" class="field-hint" role="status" hidden>目前回函僅接受出席登記。如無法出席，請直接聯繫新人。</p>
-        </div>
-        <fieldset id="guest-needs" hidden disabled>
-          <div class="field">
-            <label for="guest-diet">飲食需求 <span lang="en">DIETARY NEEDS</span><span class="required-mark" aria-hidden="true">*</span></label>
-            <select id="guest-diet" name="entry.1866120219" required>
-              <option value="" selected disabled></option>
-              <option>葷食</option>
-              <option>素食</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="guest-chair">是否需要兒童椅 <span lang="en">HIGH CHAIR</span></label>
-            <input id="guest-chair" name="entry.493684720" type="number" inputmode="numeric" min="0" step="1" aria-describedby="chair-hint">
-            <p id="chair-hint" class="field-hint">如需兒童椅，請填寫張數。</p>
-          </div>
-        </fieldset>
-        <div class="field">
-          <label for="guest-wishes">給新人的祝福 <span lang="en">WISHES</span></label>
-          <textarea id="guest-wishes" name="entry.1053223517" rows="3"></textarea>
-        </div>
-        <div class="field">
-          <label for="guest-notes">備註 <span lang="en">NOTES</span></label>
-          <input id="guest-notes" name="entry.398280177" type="text">
-        </div>
-        <button type="submit" disabled>送出回函</button>
-        <p id="rsvp-status" class="form-status" role="status" hidden></p>
-        <noscript><p class="form-status">請啟用 JavaScript 以使用出席回函。</p></noscript>
-      </form>
-      <iframe id="rsvp-frame" name="rsvp-frame" title="Google 表單回函" hidden></iframe>
-      <dialog id="rsvp-confirmation" class="rsvp-confirmation" aria-labelledby="rsvp-confirmation-title" aria-describedby="rsvp-confirmation-message">
-        <h3 id="rsvp-confirmation-title">回函已送出</h3>
-        <p id="rsvp-confirmation-message">謝謝您的回覆。Google 表單的收件狀態無法在此頁確認。</p>
-        <form method="dialog">
-          <button type="submit" autofocus>關閉</button>
-        </form>
-      </dialog>
+      <a class="rsvp-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeQNujbqUuqO3JKfE4MVUfJktgb9VPddOGr8zrtoxoG12cQeQ/viewform" target="_blank" rel="noopener">在新分頁開啟 Google 表單</a>
+      <iframe
+        class="rsvp-embed"
+        src="https://docs.google.com/forms/d/e/1FAIpQLSeQNujbqUuqO3JKfE4MVUfJktgb9VPddOGr8zrtoxoG12cQeQ/viewform?embedded=true"
+        title="婚禮出席回函 Google 表單"
+        loading="lazy"
+        width="640"
+        height="800"
+      ></iframe>
     </section>
   </main>
 
