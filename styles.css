@@ -227,6 +227,7 @@ a { color: inherit; text-decoration: none; }
 .rsvp-link { margin-top: .75rem; }
 .rsvp-embed {
   display: block;
+  background-color: white;
   max-width: 100%;
   height: clamp(22rem, 75svh, 54rem);
   margin: .5rem auto 0;
